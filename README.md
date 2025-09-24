@@ -88,3 +88,26 @@ Renew Process → Extends due date in BORROW.
 
 ---
 
+# Tech Stack
+
+Frontend: Java Swing
+
+Backend: Java (JDBC)
+
+Database: Oracle DB
+
+IDE: NetBeans
+
+---
+
+# How to Run
+
+Install Oracle Database and configure connection.
+
+Create required tables using the provided schema.
+
+Open the project in NetBeans.
+
+Update JDBC connection settings in the code.
+
+Run the project → Login as Admin or Member.
